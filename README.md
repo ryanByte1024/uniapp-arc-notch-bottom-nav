@@ -1,7 +1,7 @@
 # Ryan Arc Notch Bottom Navigation
 ## 演示效果
 
-![演示效果](../static/demo/demo.gif)
+![演示效果](https://raw.githubusercontent.com/ryanByte1024/uniapp-arc-notch-bottom-nav/master/static/demo/demo.gif)
 
 Plugin id:
 
